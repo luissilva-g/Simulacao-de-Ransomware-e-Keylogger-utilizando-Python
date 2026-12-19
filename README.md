@@ -1,4 +1,4 @@
-Relatório técnico – Simulação de Ransomware e Keylogger utilizando Python
+Simulação de Ransomware e Keylogger utilizando Python
 Projeto prático de cibersegurança | Análise de malware | Python
 1. Introdução
 Este projeto teve como objetivo desenvolver duas simulações de comportamentos maliciosos utilizando a linguagem de programação Python: um Ransomware Simulado e um Keylogger Simulado.
